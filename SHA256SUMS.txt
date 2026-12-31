@@ -1,0 +1,2 @@
+edaa35aafef995aa6f8dfd37f11d2ff2b526c126a36cd3ebdcadc5eea68165c0  current-sense-placement.zip
+f4474383be4e3f08e3c8f377ac84e3b9507d535940a1357bfbc200b1233ec475  README.md
